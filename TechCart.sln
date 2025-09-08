@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "API", "API\API.csproj", "{B4512E37-7AA6-400F-8CE7-E3B41AC36E5E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Core", "Core\Core.csproj", "{F37C162E-4FC0-446A-8829-96736F89F12E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Inftrastructure", "Inftrastructure\Inftrastructure.csproj", "{5621D196-66D6-4B5F-A0D1-C5E3A21B446B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B4512E37-7AA6-400F-8CE7-E3B41AC36E5E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4512E37-7AA6-400F-8CE7-E3B41AC36E5E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4512E37-7AA6-400F-8CE7-E3B41AC36E5E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4512E37-7AA6-400F-8CE7-E3B41AC36E5E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F37C162E-4FC0-446A-8829-96736F89F12E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F37C162E-4FC0-446A-8829-96736F89F12E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F37C162E-4FC0-446A-8829-96736F89F12E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F37C162E-4FC0-446A-8829-96736F89F12E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5621D196-66D6-4B5F-A0D1-C5E3A21B446B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5621D196-66D6-4B5F-A0D1-C5E3A21B446B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5621D196-66D6-4B5F-A0D1-C5E3A21B446B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5621D196-66D6-4B5F-A0D1-C5E3A21B446B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {96226D0A-5BCB-4B65-873E-5880C73520E1}
+	EndGlobalSection
+EndGlobal
